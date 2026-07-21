@@ -263,8 +263,6 @@ Enter parentheses string: (()()))()()(())
 Output: 8
 ```
 
-If you include a screenshot of the program output, save it as **output.png** and add the following line below.
-
 ```markdown
 ## Output Screenshot
 
